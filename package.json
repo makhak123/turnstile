@@ -1,0 +1,31 @@
+{
+  "name": "turnstile-dex",
+  "version": "1.0.0",
+  "description": "x402 token utility system for perpetual DEX",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "next lint",
+    "example": "tsx scripts/example-usage.ts"
+  },
+  "dependencies": {
+    "next": "^16.0.0",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0",
+    "class-variance-authority": "0.7.1",
+    "clsx": "2.1.1",
+    "lucide-react": "0.548.0",
+    "tailwind-merge": "3.3.1",
+    "tailwindcss-animate": "1.0.7"
+  },
+  "devDependencies": {
+    "@types/node": "^20",
+    "@types/react": "^19",
+    "@types/react-dom": "^19",
+    "tsx": "^4.7.0",
+    "typescript": "^5",
+    "tailwindcss": "4.1.16",
+    "postcss": "8.5.6"
+  }
+}
